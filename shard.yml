@@ -1,0 +1,10 @@
+name: ara3653
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Borders & Territories Elevation & Effort Estimator — estimates effort for border stretches with a Naismith-style model: time, climb per km, effort score and energy (ARA 3653, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3653:
+    main: src/main.cr
